@@ -1,0 +1,1 @@
+Terminal Launcher's wiki is on its way. Until then, the [README](https://github.com/Vyeche/TerminalLauncher#readme) covers installing and using it.
