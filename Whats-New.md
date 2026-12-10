@@ -3,6 +3,26 @@
 Changes you'd notice, newest first. To get them: `git pull` in your clone, then close and reopen the
 launcher (see [Installing](Installing#updating)).
 
+## 2026-12-09
+- **Antigravity CLI sessions:** add an **Antigravity CLI session** (Google's `agy`) to the list. It
+  opens the folder and runs `agy --conversation=<ID>` (or plain `agy` for a new conversation), the
+  same way the other agents work, in every **Open in** mode. In your kitty window Byte also tells you
+  when Antigravity is done in a tab. Type the conversation ID yourself (`/resume` in `agy` shows it);
+  see [Entry types](Entry-Types).
+
+## 2026-12-08
+- **Codex CLI sessions:** add a **Codex CLI session** to the list. It opens the folder and runs
+  `codex resume <ID>` (or plain `codex` for a new session), the same way the other agents work, in
+  every **Open in** mode. In your kitty window Byte also tells you when Codex is done in a tab. The
+  **Recent sessions** picker still reads only Claude Code's history, so type the Codex session ID or
+  name yourself (see [Entry types](Entry-Types)).
+
+## 2026-12-01
+- **AppStream metadata for software centers:** installing now adds an AppStream
+  metadata file (`~/.local/share/metainfo/net.vyechi.TerminalLauncher.metainfo.xml`),
+  so app stores can describe Terminal Launcher; removing the launcher takes it
+  away again (see [Installing](Installing#removing)).
+
 ## 2026-11-29
 - **Byte is redrawn from the owner's pencil sketch:** a soft dome of a head on sloping shoulders,
   little mitten arms, a soft pear-shaped body, two short legs under a round scoop, and a line that's
